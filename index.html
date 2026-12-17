@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>BLACK MODE — Barbershop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>WARSAW · POLAND</span><span data-i18n="topline">ТВІЙ СТИЛЬ. ТВОЇ ПРАВИЛА.</span><span>MON–SAT · 09:00–20:00</span></div>
+  <header class="header">
+    <a class="brand" href="index.html"><span>BLACK</span><b>MODE</b><i>.</i></a>
+    <nav class="nav">
+      <a href="#services" data-i18n="navServices">Послуги</a>
+      <a href="team.html" data-i18n="navTeam">Майстри</a>
+      <a href="works.html" data-i18n="navGallery">Галерея</a>
+      <a href="#reviews" data-i18n="navReviews">Відгуки</a>
+      <a href="#contacts" data-i18n="navContacts">Контакти</a>
+    </nav>
+    <div class="header-right">
+      <select id="language" aria-label="Choose language">
+        <option value="uk">UA</option><option value="en">EN</option><option value="pl">PL</option><option value="ru">RU</option>
+      </select>
+      <a class="button button-small" href="#booking" data-i18n="book">Записатися</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> EST. 2026 · WARSAW</p>
+        <h1>YOUR STYLE.<br><em>YOUR</em> RULES.</h1>
+        <p class="hero-copy" data-i18n="heroCopy">Місце, де деталі мають значення. Чіткі лінії, точна робота та атмосфера справжнього барбершопу.</p>
+        <div class="hero-actions">
+          <a class="button" href="#booking" data-i18n="bookVisit">Записатися на візит <span>↗</span></a>
+          <a class="text-link" href="#services" data-i18n="viewServices">Переглянути послуги ↓</a>
+        </div>
+      </div>
+      <div class="hero-stamp"><b>BM</b><span>BLACK MODE<br>BARBERSHOP</span></div>
+      <div class="hero-bottom"><span>01 / 04</span><span>PRECISION · STYLE · CONFIDENCE</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="section-kicker">01 — <span data-i18n="introKicker">ПРО НАС</span></div>
+      <div class="intro-grid">
+        <h2 data-i18n="introTitle">НЕ ПРОСТО<br><em>СТРИЖКА.</em></h2>
+        <div><p data-i18n="introText">BLACK MODE — простір для тих, хто цінує свій стиль. Ми поєднуємо майстерність барберів, увагу до деталей і комфортну атмосферу.</p><a class="under-link" href="team.html" data-i18n="meetTeam">Познайомитися з майстрами <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading"><div><div class="section-kicker">02 — <span data-i18n="servicesKicker">ПОСЛУГИ</span></div><h2 data-i18n="servicesTitle">НАШІ <em>ПОСЛУГИ</em></h2></div><p data-i18n="fromPrice">Ціни орієнтовні. Фінальна вартість залежить від майстра та складності роботи.</p></div>
+      <div class="service-list">
+        <article class="service-row"><span class="service-number">01</span><div><h3 data-i18n="svc1">Чоловіча стрижка</h3><p data-i18n="svc1d">Форма, текстура та чистий фініш</p></div><strong>від 80 zł</strong></article>
+        <article class="service-row"><span class="service-number">02</span><div><h3 data-i18n="svc2">Стрижка машинкою</h3><p data-i18n="svc2d">Лаконічно та акуратно</p></div><strong>від 60 zł</strong></article>
+        <article class="service-row"><span class="service-number">03</span><div><h3 data-i18n="svc3">Моделювання бороди</h3><p data-i18n="svc3d">Контур, форма та догляд</p></div><strong>від 50 zł</strong></article>
+        <article class="service-row"><span class="service-number">04</span><div><h3 data-i18n="svc4">Стрижка + борода</h3><p data-i18n="svc4d">Комплексний образ</p></div><strong>від 120 zł</strong></article>
+      </div>
+      <p class="tiny-note" data-i18n="priceNote">* Демонстраційні ціни — їх можна змінити під реальний прайс.</p>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-photo"></div><div class="feature-copy"><div class="section-kicker">03 — THE EXPERIENCE</div><h2 data-i18n="featureTitle">ТВІЙ ЧАС.<br><em>ТВІЙ СТИЛЬ.</em></h2><p data-i18n="featureText">Залиш рутину за дверима. На тебе чекають уважний сервіс, професійний підхід і результат, який говорить сам за себе.</p><a class="button" href="team.html" data-i18n="chooseBarber">Обрати майстра <span>↗</span></a></div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery">
+      <div class="section-heading"><div><div class="section-kicker">04 — <span data-i18n="galleryKicker">ПОРТФОЛІО</span></div><h2 data-i18n="galleryTitle">РОБОТИ <em>МАЙСТРІВ</em></h2></div><p data-i18n="galleryText">Кілька прикладів стилю, який надихає.</p></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Barber haircut">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Barbershop interior">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Barber tools and haircut">
+      </div>
+      <div class="works-more"><a class="button" href="works.html" data-i18n="allWorks">Усі роботи <span>↗</span></a></div>
+    </section>
+
+    <section class="reviews section-wrap" id="reviews">
+      <div class="section-kicker">05 — <span data-i18n="reviewsKicker">ВІДГУКИ</span></div><h2 data-i18n="reviewsTitle">СЛОВА <em>КЛІЄНТІВ</em></h2>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p data-i18n="review1">«Класна атмосфера та уважний майстер. Результатом задоволений.»</p><b>— ANDRII</b></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p data-i18n="review2">«Все чітко: від запису до фінального результату. Повернуся ще.»</p><b>— MARK</b></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p data-i18n="review3">«Стильне місце, професійний підхід і гарний сервіс.»</p><b>— OLEK</b></article>
+      </div>
+      <p class="tiny-note" data-i18n="reviewNote">* Відгуки демонстраційні, замінити реальними після запуску.</p>
+    </section>
+
+    <section class="booking" id="booking"><div class="booking-inner"><div class="section-kicker">06 — BOOK YOUR VISIT</div><h2 data-i18n="bookingTitle">ЧАС ДЛЯ <em>ЗМІН.</em></h2><p data-i18n="bookingText">Обери майстра та зв'яжися з нами, щоб узгодити зручний час.</p><a class="button" href="team.html" data-i18n="bookingButton">Обрати майстра <span>↗</span></a></div></section>
+
+    <section class="contacts section-wrap" id="contacts">
+      <div><div class="section-kicker">07 — <span data-i18n="contactsKicker">КОНТАКТИ</span></div><h2 data-i18n="contactsTitle">ЗНАЙДИ <em>НАС</em></h2></div>
+      <div class="contact-grid"><div><span data-i18n="addressLabel">АДРЕСА</span><p>Warszawa, Polska<br><small data-i18n="addressDemo">Демо-адреса — замінити</small></p></div><div><span data-i18n="phoneLabel">ТЕЛЕФОН</span><p>+48 000 000 000<br><small data-i18n="phoneDemo">Демо-номер — замінити</small></p></div><div><span data-i18n="hoursLabel">ГРАФІК</span><p>MON–SAT<br>09:00–20:00</p></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span>BLACK</span><b>MODE</b><i>.</i></a><span>© 2026 BLACK MODE BARBERSHOP</span><a href="#top" data-i18n="backTop">НАГОРУ ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

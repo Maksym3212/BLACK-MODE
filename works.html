@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Роботи — BLACK MODE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>WARSAW · POLAND</span><span data-i18n="topline">ТВІЙ СТИЛЬ. ТВОЇ ПРАВИЛА.</span><span>MON–SAT · 09:00–20:00</span></div>
+  <header class="header">
+    <a class="brand" href="index.html"><span>BLACK</span><b>MODE</b><i>.</i></a>
+    <nav class="nav">
+      <a href="index.html#services" data-i18n="navServices">Послуги</a>
+      <a href="team.html" data-i18n="navTeam">Майстри</a>
+      <a href="works.html" data-i18n="navGallery">Галерея</a>
+      <a href="index.html#reviews" data-i18n="navReviews">Відгуки</a>
+      <a href="index.html#contacts" data-i18n="navContacts">Контакти</a>
+    </nav>
+    <div class="header-right">
+      <select id="language" aria-label="Choose language">
+        <option value="uk">UA</option><option value="en">EN</option><option value="pl">PL</option><option value="ru">RU</option>
+      </select>
+      <a class="button button-small" href="index.html#booking" data-i18n="book">Записатися</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="works-hero">
+      <div class="section-kicker">BLACK MODE — PORTFOLIO</div>
+      <h1 data-i18n="worksTitle">НАШІ <em>РОБОТИ</em></h1>
+      <p data-i18n="worksIntro">Галерея стрижок та образів від майстрів BLACK MODE.</p>
+    </section>
+    <section class="works-section section-wrap">
+      <div class="works-filters" aria-label="Filter by barber">
+        <button class="works-filter active" data-filter="all" data-i18n="worksFilterAll">Усі роботи</button>
+        <button class="works-filter" data-filter="artem" data-i18n="worksFilterArtem">Артем</button>
+        <button class="works-filter" data-filter="max" data-i18n="worksFilterMax">Макс</button>
+        <button class="works-filter" data-filter="denis" data-i18n="worksFilterDenis">Денис</button>
+      </div>
+      <div class="works-grid">
+        <button class="work-card" data-barber="artem" data-full="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Barber haircut"><span>ARTEM KOVAL <small>FADE CUT</small></span></button>
+        <button class="work-card" data-barber="max" data-full="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Barber styling"><span>MAX ROMAN <small>CLASSIC STYLE</small></span></button>
+        <button class="work-card" data-barber="denis" data-full="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=85" alt="Modern men's haircut"><span>DENIS MELNYK <small>TEXTURED CUT</small></span></button>
+        <button class="work-card" data-barber="artem" data-full="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Barbershop style"><span>ARTEM KOVAL <small>BARBER STYLE</small></span></button>
+        <button class="work-card" data-barber="max" data-full="https://images.unsplash.com/photo-1620122830785-3b3b3c6b5b7f?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1620122830785-3b3b3c6b5b7f?auto=format&fit=crop&w=900&q=85" alt="Men's haircut detail"><span>MAX ROMAN <small>DETAIL WORK</small></span></button>
+        <button class="work-card" data-barber="denis" data-full="https://images.unsplash.com/photo-1593702295094-aea8c7d7d9d5?auto=format&fit=crop&w=1600&q=90" aria-label="Open haircut photo"><img src="https://images.unsplash.com/photo-1593702295094-aea8c7d7d9d5?auto=format&fit=crop&w=900&q=85" alt="Barber haircut detail"><span>DENIS MELNYK <small>SKIN FADE</small></span></button>
+      </div>
+      <p class="tiny-note works-note" data-i18n="worksDemo">Фото в галереї демонстраційні — замініть їх на реальні роботи барберів.</p>
+      <a class="under-link works-home-link" href="index.html" data-i18n="worksBack">Повернутися на головну</a>
+    </section>
+  </main>
+  <div class="lightbox" id="worksLightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image">×</button>
+    <img src="" alt="Selected haircut">
+  </div>
+  <footer><a class="brand" href="index.html"><span>BLACK</span><b>MODE</b><i>.</i></a><span>© 2026 BLACK MODE BARBERSHOP</span><a href="index.html" data-i18n="homeLink">ГОЛОВНА</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
